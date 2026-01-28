@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kasir Moses Sports Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="kasir-container">
+    <img src="foto logo.jpeg" class="logo" alt="Cashier Moses">
+    <h2>Kasir Sederhana</h2>
+    <form id="formBarang">
+      <label>Nama Barang:</label>
+      <input type="text" id="namaBarang" required>
+      <label>Harga:</label>
+      <input type="number" id="hargaBarang" required>
+      <label>Jumlah:</label>
+      <input type="number" id="jumlahBarang" required min="1">
+      <button type="submit">Tambah Barang</button>
+    </form>
+    <div id="daftarBarang"></div>
+    <div class="struk" id="strukBelanja" style="display:none;"></div>
+    <div id="bayarSection" style="display:none;">
+      <label>Bayar:</label>
+      <input type="number" id="bayarInput">
+      <button onclick="prosesBayar()">Bayar</button>
+    </div>
+    <div id="hasilBayar"></div>
+  </div>
+  <script src="kasir.js"></script>
+</body>
+<footer>
+    &trade; Toko MOSES 
+</footer>
+</html>
+<!---wkwk--->
